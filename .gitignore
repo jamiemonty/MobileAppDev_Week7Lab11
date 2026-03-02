@@ -6,6 +6,10 @@ node_modules/
 # Ignore nested ShopDemo copy
 ShopDemo/
 
+# config
+config.js
+config.example.js
+
 # Expo
 .expo/
 dist/
