@@ -13,6 +13,8 @@ export default function HomeScreen({ navigation }) {
       <Text style={styles.title}>Welcome to ShopDemo</Text>
       <Text style={styles.text}>Manage your inventory from the Inventory screen.</Text>
       <Button title="Go to Inventory" onPress={() => navigation.navigate('Inventory')} />
+      <View style={styles.spacer} />
+      <Button title="Browse Products" onPress={() => navigation.navigate('ProductBrowser')} />
     </View>
   );
 }
@@ -21,4 +23,5 @@ const styles = StyleSheet.create({
   container: { flex: 1, alignItems: 'center', justifyContent: 'center', padding: 16 },
   title: { fontSize: 22, fontWeight: '700', marginBottom: 8 },
   text: { marginBottom: 16, color: '#444' },
+  spacer: { height: 12 },
 });

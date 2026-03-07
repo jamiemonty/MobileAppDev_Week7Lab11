@@ -8,6 +8,8 @@ import { createNativeStackNavigator } from '@react-navigation/native-stack';
 
 import HomeScreen from './screens/HomeScreen';
 import InventoryScreen from './screens/InventoryScreen';
+import ProductBrowserScreen from './screens/ProductBrowserScreen';
+import ProductBasketScreen from './screens/ProductBasketScreen';
 
 const Stack = createNativeStackNavigator();
 
@@ -17,6 +19,8 @@ export default function App() {
       <Stack.Navigator initialRouteName="Home">
         <Stack.Screen name="Home" component={HomeScreen} />
         <Stack.Screen name="Inventory" component={InventoryScreen} options={{ title: 'Inventory' }} />
+        <Stack.Screen name="ProductBrowser" component={ProductBrowserScreen} options={{ title: 'Product Browser' }} />
+        <Stack.Screen name="ProductBasket" component={ProductBasketScreen} options={{ title: 'My Basket' }} />
       </Stack.Navigator>
     </NavigationContainer>
   );

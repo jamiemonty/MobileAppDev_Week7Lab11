@@ -8,7 +8,7 @@
 // - Notes: All functions throw on non-OK responses. BASE_URL should point to backend server.
 
 import { BASE_URL as CONFIG_BASE_URL } from '../config.example';
-const BASE_URL = CONFIG_BASE_URL || 'https://your-backend.example';
+const BASE_URL = CONFIG_BASE_URL || 'https://theda-unstylized-kyoko.ngrok-free.dev';
 
 // Fetch the list of products from the backend.
 // Throws an Error if the response is not ok.
